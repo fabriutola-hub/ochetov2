@@ -1,0 +1,265 @@
+{
+  "downloaded": [
+    {
+      "url": "https://www.matcharen.com/_next/static/media/19cfc7226ec3afaa-s.woff2",
+      "file": "public/fonts/matcharen/19cfc7226ec3afaa-s.woff2",
+      "publicPath": "/fonts/matcharen/19cfc7226ec3afaa-s.woff2"
+    },
+    {
+      "url": "https://www.matcharen.com/_next/static/media/21350d82a1f187e9-s.woff2",
+      "file": "public/fonts/matcharen/21350d82a1f187e9-s.woff2",
+      "publicPath": "/fonts/matcharen/21350d82a1f187e9-s.woff2"
+    },
+    {
+      "url": "https://www.matcharen.com/_next/static/media/8e9860b6e62d6359-s.woff2",
+      "file": "public/fonts/matcharen/8e9860b6e62d6359-s.woff2",
+      "publicPath": "/fonts/matcharen/8e9860b6e62d6359-s.woff2"
+    },
+    {
+      "url": "https://www.matcharen.com/_next/static/media/ba9851c3c22cd980-s.woff2",
+      "file": "public/fonts/matcharen/ba9851c3c22cd980-s.woff2",
+      "publicPath": "/fonts/matcharen/ba9851c3c22cd980-s.woff2"
+    },
+    {
+      "url": "https://www.matcharen.com/_next/static/media/c5fe6dc8356a8c31-s.woff2",
+      "file": "public/fonts/matcharen/c5fe6dc8356a8c31-s.woff2",
+      "publicPath": "/fonts/matcharen/c5fe6dc8356a8c31-s.woff2"
+    },
+    {
+      "url": "https://www.matcharen.com/_next/static/media/df0a9ae256c0569c-s.woff2",
+      "file": "public/fonts/matcharen/df0a9ae256c0569c-s.woff2",
+      "publicPath": "/fonts/matcharen/df0a9ae256c0569c-s.woff2"
+    },
+    {
+      "url": "https://www.matcharen.com/_next/static/media/e4af272ccee01ff0-s.p.woff2",
+      "file": "public/fonts/matcharen/e4af272ccee01ff0-s.p.woff2",
+      "publicPath": "/fonts/matcharen/e4af272ccee01ff0-s.p.woff2"
+    },
+    {
+      "url": "https://www.matcharen.com/favicon.ico",
+      "file": "public/seo/favicon.ico",
+      "publicPath": "/seo/favicon.ico"
+    },
+    {
+      "url": "https://www.matcharen.com/images/common/person-01.webp",
+      "file": "public/images/common/person-01.webp",
+      "publicPath": "/images/common/person-01.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/common/ren-loading-logo.svg",
+      "file": "public/images/common/ren-loading-logo.svg",
+      "publicPath": "/images/common/ren-loading-logo.svg"
+    },
+    {
+      "url": "https://www.matcharen.com/images/common/ren-logo-2-white.svg",
+      "file": "public/images/common/ren-logo-2-white.svg",
+      "publicPath": "/images/common/ren-logo-2-white.svg"
+    },
+    {
+      "url": "https://www.matcharen.com/images/common/ren-logo-2.svg",
+      "file": "public/images/common/ren-logo-2.svg",
+      "publicPath": "/images/common/ren-logo-2.svg"
+    },
+    {
+      "url": "https://www.matcharen.com/images/common/ren-logo-3.svg",
+      "file": "public/images/common/ren-logo-3.svg",
+      "publicPath": "/images/common/ren-logo-3.svg"
+    },
+    {
+      "url": "https://www.matcharen.com/images/common/three-person-parts.svg",
+      "file": "public/images/common/three-person-parts.svg",
+      "publicPath": "/images/common/three-person-parts.svg"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/bg-reception-black.svg",
+      "file": "public/images/home/bg-reception-black.svg",
+      "publicPath": "/images/home/bg-reception-black.svg"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/concept-image.webp",
+      "file": "public/images/home/concept-image.webp",
+      "publicPath": "/images/home/concept-image.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/concept-wave.webp",
+      "file": "public/images/home/concept-wave.webp",
+      "publicPath": "/images/home/concept-wave.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/franchise-link-bg.webp",
+      "file": "public/images/home/franchise-link-bg.webp",
+      "publicPath": "/images/home/franchise-link-bg.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/link-list-image-char.webp",
+      "file": "public/images/home/link-list-image-char.webp",
+      "publicPath": "/images/home/link-list-image-char.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/link-list-image.webp",
+      "file": "public/images/home/link-list-image.webp",
+      "publicPath": "/images/home/link-list-image.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/location-link-bg.webp",
+      "file": "public/images/home/location-link-bg.webp",
+      "publicPath": "/images/home/location-link-bg.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/main-view-image-1.webp",
+      "file": "public/images/home/main-view-image-1.webp",
+      "publicPath": "/images/home/main-view-image-1.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/main-view-image-2.webp",
+      "file": "public/images/home/main-view-image-2.webp",
+      "publicPath": "/images/home/main-view-image-2.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/main-view-image-3.webp",
+      "file": "public/images/home/main-view-image-3.webp",
+      "publicPath": "/images/home/main-view-image-3.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/main-view-image-4.webp",
+      "file": "public/images/home/main-view-image-4.webp",
+      "publicPath": "/images/home/main-view-image-4.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/main-view-image-5.webp",
+      "file": "public/images/home/main-view-image-5.webp",
+      "publicPath": "/images/home/main-view-image-5.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/mainView-leftWave.svg",
+      "file": "public/images/home/mainView-leftWave.svg",
+      "publicPath": "/images/home/mainView-leftWave.svg"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/mainView-rightWave.svg",
+      "file": "public/images/home/mainView-rightWave.svg",
+      "publicPath": "/images/home/mainView-rightWave.svg"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/mainView-sp-bottomWave.webp",
+      "file": "public/images/home/mainView-sp-bottomWave.webp",
+      "publicPath": "/images/home/mainView-sp-bottomWave.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/mainView-sp-logo-matcha.svg",
+      "file": "public/images/home/mainView-sp-logo-matcha.svg",
+      "publicPath": "/images/home/mainView-sp-logo-matcha.svg"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/mainView-sp-topWave.webp",
+      "file": "public/images/home/mainView-sp-topWave.webp",
+      "publicPath": "/images/home/mainView-sp-topWave.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/match&mochi-icon.svg",
+      "file": "public/images/home/match&mochi-icon.svg",
+      "publicPath": "/images/home/match&mochi-icon.svg"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/matcha-drink-1.webp",
+      "file": "public/images/home/matcha-drink-1.webp",
+      "publicPath": "/images/home/matcha-drink-1.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/matcha-drink-2.webp",
+      "file": "public/images/home/matcha-drink-2.webp",
+      "publicPath": "/images/home/matcha-drink-2.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/matcha-drink-3.webp",
+      "file": "public/images/home/matcha-drink-3.webp",
+      "publicPath": "/images/home/matcha-drink-3.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/matcha-drink-4.webp",
+      "file": "public/images/home/matcha-drink-4.webp",
+      "publicPath": "/images/home/matcha-drink-4.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/matcha-drink-5.webp",
+      "file": "public/images/home/matcha-drink-5.webp",
+      "publicPath": "/images/home/matcha-drink-5.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/matcha-drink-6.webp",
+      "file": "public/images/home/matcha-drink-6.webp",
+      "publicPath": "/images/home/matcha-drink-6.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/matcha-ren-char.svg",
+      "file": "public/images/home/matcha-ren-char.svg",
+      "publicPath": "/images/home/matcha-ren-char.svg"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/menu-item-matchadrink.webp",
+      "file": "public/images/home/menu-item-matchadrink.webp",
+      "publicPath": "/images/home/menu-item-matchadrink.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/menu-item-matchamontbalnc.webp",
+      "file": "public/images/home/menu-item-matchamontbalnc.webp",
+      "publicPath": "/images/home/menu-item-matchamontbalnc.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/menu-item-matchashake.webp",
+      "file": "public/images/home/menu-item-matchashake.webp",
+      "publicPath": "/images/home/menu-item-matchashake.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/menu-item-mochicrepes.webp",
+      "file": "public/images/home/menu-item-mochicrepes.webp",
+      "publicPath": "/images/home/menu-item-mochicrepes.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/menu-item-mochiicecream.webp",
+      "file": "public/images/home/menu-item-mochiicecream.webp",
+      "publicPath": "/images/home/menu-item-mochiicecream.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/menu-item-other.webp",
+      "file": "public/images/home/menu-item-other.webp",
+      "publicPath": "/images/home/menu-item-other.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/menu-item-pints.webp",
+      "file": "public/images/home/menu-item-pints.webp",
+      "publicPath": "/images/home/menu-item-pints.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/menu-item-softserve.webp",
+      "file": "public/images/home/menu-item-softserve.webp",
+      "publicPath": "/images/home/menu-item-softserve.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/menu-sp-wave.webp",
+      "file": "public/images/home/menu-sp-wave.webp",
+      "publicPath": "/images/home/menu-sp-wave.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/menu-wave.webp",
+      "file": "public/images/home/menu-wave.webp",
+      "publicPath": "/images/home/menu-wave.webp"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/news-wave.svg",
+      "file": "public/images/home/news-wave.svg",
+      "publicPath": "/images/home/news-wave.svg"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/ren-char.svg",
+      "file": "public/images/home/ren-char.svg",
+      "publicPath": "/images/home/ren-char.svg"
+    },
+    {
+      "url": "https://www.matcharen.com/images/home/second-view-matcha.webp",
+      "file": "public/images/home/second-view-matcha.webp",
+      "publicPath": "/images/home/second-view-matcha.webp"
+    }
+  ],
+  "failed": []
+}

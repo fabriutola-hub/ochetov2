@@ -1,0 +1,152 @@
+{
+  "desktop": {
+    "scrollHeight": 7770,
+    "hero": {
+      "x": 0,
+      "y": 39,
+      "width": 1425,
+      "height": 900
+    },
+    "matcha": {
+      "x": 0,
+      "y": 939,
+      "width": 1425,
+      "height": 952
+    },
+    "concept": {
+      "x": 0,
+      "y": 1891,
+      "width": 1425,
+      "height": 1224
+    },
+    "menu": {
+      "x": 0,
+      "y": 3035,
+      "width": 1425,
+      "height": 1149
+    },
+    "links": {
+      "x": 0,
+      "y": 4284,
+      "width": 1425,
+      "height": 1604
+    },
+    "news": {
+      "x": 0,
+      "y": 5888,
+      "width": 1425,
+      "height": 1295
+    },
+    "footer": {
+      "x": 0,
+      "y": 7182,
+      "width": 1425,
+      "height": 588
+    },
+    "heroImage": {
+      "x": 513,
+      "y": 160,
+      "width": 400,
+      "height": 580
+    },
+    "logo": {
+      "x": 0,
+      "y": 0,
+      "width": 199,
+      "height": 199
+    },
+    "nav": {
+      "x": 727,
+      "y": 8,
+      "width": 690,
+      "height": 60
+    },
+    "menuGrid": {
+      "x": 565,
+      "y": 3471,
+      "width": 780,
+      "height": 477
+    },
+    "linkCard": {
+      "x": 80,
+      "y": 5096,
+      "width": 1265,
+      "height": 792
+    }
+  },
+  "mobile": {
+    "scrollHeight": 7920,
+    "hero": {
+      "x": 0,
+      "y": 98,
+      "width": 390,
+      "height": 600
+    },
+    "matcha": {
+      "x": 0,
+      "y": 698,
+      "width": 390,
+      "height": 1304
+    },
+    "concept": {
+      "x": 0,
+      "y": 2002,
+      "width": 390,
+      "height": 1242
+    },
+    "menu": {
+      "x": 0,
+      "y": 3244,
+      "width": 390,
+      "height": 1549
+    },
+    "links": {
+      "x": 0,
+      "y": 4885,
+      "width": 390,
+      "height": 900
+    },
+    "news": {
+      "x": 0,
+      "y": 5785,
+      "width": 390,
+      "height": 1576
+    },
+    "footer": {
+      "x": 0,
+      "y": 7360,
+      "width": 390,
+      "height": 560
+    },
+    "heroImage": {
+      "x": -39,
+      "y": 177,
+      "width": 260,
+      "height": 380
+    },
+    "logo": {
+      "x": 0,
+      "y": 0,
+      "width": 98,
+      "height": 98
+    },
+    "nav": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    "menuGrid": {
+      "x": 20,
+      "y": 3856,
+      "width": 350,
+      "height": 914
+    },
+    "linkCard": {
+      "x": 20,
+      "y": 5345,
+      "width": 350,
+      "height": 440
+    }
+  }
+}

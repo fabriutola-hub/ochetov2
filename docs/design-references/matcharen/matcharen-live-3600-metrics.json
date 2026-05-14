@@ -1,0 +1,32 @@
+{
+  "desktop": {
+    "scrollHeight": 7771,
+    "hero": null,
+    "matcha": null,
+    "concept": null,
+    "menu": null,
+    "links": null,
+    "news": null,
+    "footer": null,
+    "heroImage": null,
+    "logo": null,
+    "nav": null,
+    "menuGrid": null,
+    "linkCard": null
+  },
+  "mobile": {
+    "scrollHeight": 7922,
+    "hero": null,
+    "matcha": null,
+    "concept": null,
+    "menu": null,
+    "links": null,
+    "news": null,
+    "footer": null,
+    "heroImage": null,
+    "logo": null,
+    "nav": null,
+    "menuGrid": null,
+    "linkCard": null
+  }
+}

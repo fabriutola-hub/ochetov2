@@ -1,0 +1,2507 @@
+{
+  "desktop": {
+    "title": "REN | Authentic Matcha & Mochi Experience in California",
+    "url": "https://www.matcharen.com/?ref=lapaninja",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scrollHeight": 7771,
+    "htmlClass": "[--fluid-var-base:390] text-[calc(100/var(--fluid-var-base)*16vw)] md:[--fluid-var-base:1440]",
+    "bodyClass": "__className_f367f3 relative",
+    "cssVars": {
+      "--tracking-tight": "-.025em",
+      "--tw-ring-offset-shadow": "0 0 #0000",
+      "--tw-inset-shadow-alpha": "100%",
+      "--tw-ring-shadow": "0 0 #0000",
+      "--color-ren-green": "#00672a",
+      "--text-2xl": "1.5rem",
+      "--blur-lg": "16px",
+      "--text-9xl": "8rem",
+      "--tw-drop-shadow-alpha": "100%",
+      "--tracking-tighter": "-.05em",
+      "--text-7xl": "4.5rem",
+      "--text-lg": "1.125rem",
+      "--text-8xl--line-height": "1",
+      "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+      "--radius-3xl": "1.5rem",
+      "--text-5xl--line-height": "1",
+      "--text-2xl--line-height": "calc(2 / 1.5)",
+      "--tw-inset-ring-shadow": "0 0 #0000",
+      "--text-base--line-height": "calc(1.5 / 1)",
+      "--spacing": ".25rem",
+      "--radius-4xl": "2rem",
+      "--background": "#0a0a0a",
+      "--tw-translate-z": "0",
+      "--tw-scale-y": "1",
+      "--font-mono": "ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace",
+      "--text-8xl": "6rem",
+      "--text-xl--line-height": "calc(1.75 / 1.25)",
+      "--color-ren-green-second": "#007e27",
+      "--font-weight-semibold": "600",
+      "--text-sm": ".875rem",
+      "--tw-translate-y": "0",
+      "--blur-md": "12px",
+      "--swiper-theme-color": "#007aff",
+      "--text-9xl--line-height": "1",
+      "--tw-inset-shadow": "0 0 #0000",
+      "--tw-ring-offset-color": "#fff",
+      "--text-lg--line-height": "calc(1.75 / 1.125)",
+      "--tw-content": "\"\"",
+      "--color-white": "#fff",
+      "--color-ren-white": "#f7f2f3",
+      "--tw-shadow-alpha": "100%",
+      "--leading-tight": "1.25",
+      "--radius-sm": ".25rem",
+      "--font-sans": "ui-sans-serif,system-ui,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+      "--text-4xl": "2.25rem",
+      "--tw-scale-z": "1",
+      "--tw-border-style": "solid",
+      "--font-weight-bold": "700",
+      "--tracking-normal": "0em",
+      "--tw-shadow": "0 0 #0000",
+      "--text-sm--line-height": "calc(1.25 / .875)",
+      "--tw-translate-x": "0",
+      "--tw-ring-offset-width": "0px",
+      "--copper": "\"copperplate\",serif",
+      "--text-3xl--line-height": "calc(2.25 / 1.875)",
+      "--text-5xl": "3rem",
+      "--text-6xl": "3.75rem",
+      "--text-3xl": "1.875rem",
+      "--text-xs": ".75rem",
+      "--text-xs--line-height": "calc(1 / .75)",
+      "--default-font-family": "ui-sans-serif,system-ui,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+      "--color-black": "#000",
+      "--tw-scale-x": "1",
+      "--fluid-var-base": "1440",
+      "--default-transition-duration": ".15s",
+      "--radius-xl": ".75rem",
+      "--radius-2xl": "1rem",
+      "--tw-space-y-reverse": "0",
+      "--text-6xl--line-height": "1",
+      "--radius-md": ".375rem",
+      "--text-7xl--line-height": "1",
+      "--text-xl": "1.25rem",
+      "--text-4xl--line-height": "calc(2.5 / 2.25)",
+      "--radius-lg": ".5rem",
+      "--text-base": "1rem",
+      "--default-mono-font-family": "ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace",
+      "--ease-in-out": "cubic-bezier(.4,0,.2,1)"
+    },
+    "fonts": [
+      "Inter, \"Inter Fallback\"",
+      "copperplate, serif"
+    ],
+    "colors": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 103, 42)",
+      "rgb(247, 242, 243)",
+      "rgb(255, 255, 255)",
+      "rgb(0, 126, 39)"
+    ],
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "classes": "flex justify-between z-9999",
+        "text": "home about menu location contact",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1425,
+          "height": 199
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, \"Inter Fallback\"",
+          "lineHeight": "24px",
+          "color": "rgb(0, 0, 0)",
+          "width": "1425px",
+          "height": "198.719px",
+          "display": "flex",
+          "flexDirection": "row",
+          "justifyContent": "space-between",
+          "border": "0px solid rgb(0, 0, 0)",
+          "overflow": "visible",
+          "position": "static",
+          "zIndex": "9999",
+          "opacity": "1",
+          "transition": "all",
+          "objectFit": "fill"
+        },
+        "images": [
+          {
+            "src": "https://www.matcharen.com/images/common/ren-loading-logo.svg",
+            "originalSrc": "/images/common/ren-loading-logo.svg",
+            "alt": "Matcha ren logo",
+            "width": 179,
+            "height": 239,
+            "classes": "w-full h-full object-cover"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "classes": "relative overflow-hidden max-h-150 min-h-auto h-[calc(100vh-80px)] md:h-screen md:max-h-screen md:-mt-40 md:pt-40 md:pb-40",
+        "text": "This website uses cookies to enhance your browsing experience and improve our services. For more information, please see our [Cookie Policy]. × REN is a Matcha & Mochi concept brand based in California. We are offering rich, intense matcha in a variety of creative arrangements, delivering it in many different products to everyone",
+        "rect": {
+          "x": 0,
+          "y": 39,
+          "width": 1425,
+          "height": 900
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, \"Inter Fallback\"",
+          "lineHeight": "24px",
+          "color": "rgb(0, 0, 0)",
+          "padding": "160px 0px",
+          "margin": "-160px 0px 0px",
+          "width": "1425px",
+          "height": "900px",
+          "display": "block",
+          "flexDirection": "row",
+          "border": "0px solid rgb(0, 0, 0)",
+          "overflow": "hidden",
+          "position": "relative",
+          "opacity": "1",
+          "transition": "all",
+          "objectFit": "fill"
+        },
+        "images": [
+          {
+            "src": "https://www.matcharen.com/images/home/mainView-sp-logo-matcha.svg",
+            "originalSrc": "/images/home/mainView-sp-logo-matcha.svg",
+            "alt": "Matcha REN sub-logo",
+            "width": 0,
+            "height": 0,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/images/home/matcha-ren-char.svg",
+            "originalSrc": "/images/home/matcha-ren-char.svg",
+            "alt": "Matcha REN sub-logo",
+            "width": 400,
+            "height": 190,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-1.webp&w=828&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-1.webp&w=1920&q=75",
+            "alt": "Matcha Mont Blanc dessert with bright green noodle-like topping on white cream layers in a clear cup. Japanese-inspired sweet treat with contrasting textures.",
+            "width": 1060,
+            "height": 1660,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-2.webp&w=828&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-2.webp&w=1920&q=75",
+            "alt": "Layered matcha-strawberry parfait in a clear cup. Red strawberries and cake at bottom, white cream in middle, and green matcha noodles on top with waffle cone decoration. A colorful Japanese-fusion dessert.",
+            "width": 1060,
+            "height": 1660,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-3.webp&w=828&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-3.webp&w=1920&q=75",
+            "alt": "Bright green matcha soft serve with spiral peaks in a clear cup, accompanied by white rice dumplings (dango) on a bamboo skewer. Modern presentation of traditional Japanese flavors.",
+            "width": 1040,
+            "height": 1660,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-4.webp&w=828&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-4.webp&w=1920&q=75",
+            "alt": "Yellow-green layered parfait featuring cereal base with mango sauce, white cream middle, and green matcha noodles on top. Decorated with yellow mango cubes and waffle cone, combining Asian and Western dessert elements.",
+            "width": 1060,
+            "height": 1660,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-5.webp&w=828&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-5.webp&w=1920&q=75",
+            "alt": "Two-in-one matcha dessert drink: iced matcha milk topped with matcha soft serve and a waffle cone in a clear cup. Combines beverage and ice cream in a single Japanese-inspired treat.",
+            "width": 1076,
+            "height": 1676,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/images/home/match&mochi-icon.svg",
+            "originalSrc": "/images/home/match&mochi-icon.svg",
+            "alt": "match&mochi-icon",
+            "width": 98,
+            "height": 98,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/images/home/ren-char.svg",
+            "originalSrc": "/images/home/ren-char.svg",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": ""
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-topWave.webp&w=1080&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-topWave.webp&w=1080&q=75",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-bottomWave.webp&w=1080&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-bottomWave.webp&w=1080&q=75",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/images/home/mainView-rightWave.svg",
+            "originalSrc": "/images/home/mainView-rightWave.svg",
+            "alt": "",
+            "width": 805,
+            "height": 375,
+            "classes": "absolute z-2 w-143 right-0 bottom-0 move-wave"
+          },
+          {
+            "src": "https://www.matcharen.com/images/home/mainView-leftWave.svg",
+            "originalSrc": "/images/home/mainView-leftWave.svg",
+            "alt": "",
+            "width": 575,
+            "height": 306,
+            "classes": "absolute z-2 w-153 left-0 bottom-0 move-wave"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "classes": "relative bg-(--color-ren-green) overflow-hidden md:flex md:justify-between",
+        "text": "What is \"Matcha\"? Japanese culture spanning a thousand years Matcha is a special presence with a history of over a thousand years in Japan. It was popularized by Zen monks and has been cherished as the centerpiece of the tea ceremony. Its vibrant green color and rich flavor are symbols of Japanese culture, continuing to captivate many people to this day. Superfood Matcha is rich in catechins, which have powerful antioxidant properties. In addition to helping control fat and cholesterol levels, it is also abundant in theanine, which promotes relaxation. Matcha is a superfood that supports a healthy lifestyle.",
+        "rect": {
+          "x": 0,
+          "y": 939,
+          "width": 1425,
+          "height": 948
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, \"Inter Fallback\"",
+          "lineHeight": "24px",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(0, 103, 42)",
+          "width": "1425px",
+          "height": "948.219px",
+          "display": "flex",
+          "flexDirection": "row",
+          "justifyContent": "space-between",
+          "border": "0px solid rgb(0, 0, 0)",
+          "overflow": "hidden",
+          "position": "relative",
+          "opacity": "1",
+          "transition": "all",
+          "objectFit": "fill"
+        },
+        "images": [
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fsecond-view-matcha.webp&w=1200&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fsecond-view-matcha.webp&w=3840&q=75",
+            "alt": "The matcha sauce is being pressed out of a metal extruder and heaped into a clear cup.",
+            "width": 1104,
+            "height": 1904,
+            "classes": "mx-auto w-60 md:w-138"
+          },
+          {
+            "src": "https://www.matcharen.com/images/home/bg-reception-black.svg",
+            "originalSrc": "/images/home/bg-reception-black.svg",
+            "alt": "",
+            "width": 612,
+            "height": 306,
+            "classes": "w-full"
+          },
+          {
+            "src": "https://www.matcharen.com/images/home/bg-reception-black.svg",
+            "originalSrc": "/images/home/bg-reception-black.svg",
+            "alt": "",
+            "width": 612,
+            "height": 306,
+            "classes": "w-full"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "classes": "overflow-hidden",
+        "text": "Concept We are a specialty shop offering matcha & mochi sweets, dedicated to bringing the traditional taste of Japanese matcha to the world. We feature rich matcha in a variety of creative arrangements, offering a wide range of products for you to enjoy. VIEW MORE VIEW MORE",
+        "rect": {
+          "x": 0,
+          "y": 1887,
+          "width": 1425,
+          "height": 1224
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, \"Inter Fallback\"",
+          "lineHeight": "24px",
+          "color": "rgb(0, 0, 0)",
+          "width": "1425px",
+          "height": "1224.19px",
+          "display": "block",
+          "flexDirection": "row",
+          "border": "0px solid rgb(0, 0, 0)",
+          "overflow": "hidden",
+          "position": "static",
+          "opacity": "1",
+          "transition": "all",
+          "objectFit": "fill"
+        },
+        "images": [
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fconcept-image.webp&w=384&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fconcept-image.webp&w=750&q=75",
+            "alt": "Matcha sauce flows down from a special extruder into a transparent cup. The cup is held in the hand and receives the matcha topping in the form of sauce on top of the matcha cream. Matcha dessert serving process.",
+            "width": 960,
+            "height": 1480,
+            "classes": "h-auto w-full object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fcommon%2Fperson-01.webp&w=384&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fcommon%2Fperson-01.webp&w=384&q=75",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "mr-0 ml-auto md:ml-0 md:mr-auto md:w-45"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fconcept-wave.webp&w=1920&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fconcept-wave.webp&w=1920&q=75",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-full h-auto object-cover"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "classes": "relative md:-mt-20",
+        "text": "Menu Rich Flavor, delivered to you. We have prepared special sweets and drinks made with carefully selected matcha. From soft serve and shakes to pint-sized ice cream, our wide variety of menu items will brighten your moments. VIEW MORE VIEW MORE MATCHA DRINK MATCHA SHAKE MOCHI CREPES MATCHA MONT BLANC MOCHI ICE CREAM PINTS SOFTSERVE",
+        "rect": {
+          "x": 0,
+          "y": 3031,
+          "width": 1425,
+          "height": 1149
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, \"Inter Fallback\"",
+          "lineHeight": "24px",
+          "color": "rgb(0, 0, 0)",
+          "margin": "-80px 0px 0px",
+          "width": "1425px",
+          "height": "1148.72px",
+          "display": "block",
+          "flexDirection": "row",
+          "border": "0px solid rgb(0, 0, 0)",
+          "overflow": "visible",
+          "position": "relative",
+          "opacity": "1",
+          "transition": "all",
+          "objectFit": "fill"
+        },
+        "images": [
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchadrink.webp&w=750&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchadrink.webp&w=750&q=75",
+            "alt": "matcha drink",
+            "width": 0,
+            "height": 0,
+            "classes": "w-41.25 md:w-45 object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchashake.webp&w=750&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchashake.webp&w=750&q=75",
+            "alt": "matcha shake",
+            "width": 0,
+            "height": 0,
+            "classes": "w-41.25 md:w-45 object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochicrepes.webp&w=750&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochicrepes.webp&w=750&q=75",
+            "alt": "mochi crepes",
+            "width": 0,
+            "height": 0,
+            "classes": "w-41.25 md:w-45 object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchamontbalnc.webp&w=750&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchamontbalnc.webp&w=750&q=75",
+            "alt": "matcha mont blanc",
+            "width": 0,
+            "height": 0,
+            "classes": "w-41.25 md:w-45 object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochiicecream.webp&w=750&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochiicecream.webp&w=750&q=75",
+            "alt": "mochi ice cream",
+            "width": 0,
+            "height": 0,
+            "classes": "w-41.25 md:w-45 object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-pints.webp&w=750&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-pints.webp&w=750&q=75",
+            "alt": "pints",
+            "width": 0,
+            "height": 0,
+            "classes": "w-41.25 md:w-45 object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-softserve.webp&w=750&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-softserve.webp&w=750&q=75",
+            "alt": "softserve",
+            "width": 0,
+            "height": 0,
+            "classes": "w-41.25 md:w-45 object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-other.webp&w=750&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-other.webp&w=750&q=75",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-41.25 md:w-45 object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-wave.webp&w=1920&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-wave.webp&w=1920&q=75",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-sp-wave.webp&w=1920&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-sp-wave.webp&w=1920&q=75",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/images/common/three-person-parts.svg",
+            "originalSrc": "/images/common/three-person-parts.svg",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-20 md:w-40 person-1"
+          },
+          {
+            "src": "https://www.matcharen.com/images/common/three-person-parts.svg",
+            "originalSrc": "/images/common/three-person-parts.svg",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-20 md:w-40"
+          },
+          {
+            "src": "https://www.matcharen.com/images/common/three-person-parts.svg",
+            "originalSrc": "/images/common/three-person-parts.svg",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-20 md:w-40 person-2"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "classes": "",
+        "text": "Location Experience the taste of matcha in your city We are sharing the charm of matcha at stores around the world. Please visit a store near you and enjoy a special moment. VIEW MORE VIEW MORE",
+        "rect": {
+          "x": 0,
+          "y": 4284,
+          "width": 1425,
+          "height": 1604
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, \"Inter Fallback\"",
+          "lineHeight": "24px",
+          "color": "rgb(0, 0, 0)",
+          "width": "1425px",
+          "height": "1604px",
+          "display": "block",
+          "flexDirection": "row",
+          "border": "0px solid rgb(0, 0, 0)",
+          "overflow": "visible",
+          "position": "static",
+          "opacity": "1",
+          "transition": "all",
+          "objectFit": "fill"
+        },
+        "images": [
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Flink-list-image-char.webp&w=3840&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Flink-list-image-char.webp&w=3840&q=75",
+            "alt": "enjoy matcha & mochi",
+            "width": 0,
+            "height": 0,
+            "classes": "w-full h-auto object-cover"
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "classes": "overflow-hidden relative md:pb-[22vw]",
+        "text": "News May 15, 2025 Grand Opening Coming Soon to Art District LA Exciting news for matcha enthusiasts: Matcha REN is set to celebrate the grand opening of its new location in the Arts District of Los Angeles at 950 E 3rd St. Following the success of its pop-up, which has been delighting patrons with offerings like matcha lattes, mochi crepes, and soft serves, the establishment is transitioning into a permanent fixture in the neighborhood. The updated menu features refreshing options such as Matcha Soda, Banana Cream Matcha Latte, and fruit-infused matcha lattes including mango, strawberry, and blueberry varieties. Open daily from 12 PM to 9 PM, including holidays, Matcha REN invites you to experience its expanded selection of matcha-infused delights in a cozy and inviting setting. May 15, 2025 New Location coming this summer at Shops at Santa Anita Exciting news for matcha enthusiasts in t",
+        "rect": {
+          "x": 0,
+          "y": 5888,
+          "width": 1425,
+          "height": 1295
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, \"Inter Fallback\"",
+          "lineHeight": "24px",
+          "color": "rgb(0, 0, 0)",
+          "padding": "0px 0px 316.8px",
+          "width": "1425px",
+          "height": "1295.36px",
+          "display": "block",
+          "flexDirection": "row",
+          "border": "0px solid rgb(0, 0, 0)",
+          "overflow": "hidden",
+          "position": "relative",
+          "opacity": "1",
+          "transition": "all",
+          "objectFit": "fill"
+        },
+        "images": [
+          {
+            "src": "https://www.matcharen.com/images/home/news-wave.svg",
+            "originalSrc": "/images/home/news-wave.svg",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-140 md:w-202"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "tag": "footer",
+        "classes": "relative overflow-hidden",
+        "text": "home about menu location contact We are offering rich, intense matcha in a variety of creative arrangements, delivering it in many different products to everyone. Social: Instagram © MATCHA REN",
+        "rect": {
+          "x": 0,
+          "y": 7183,
+          "width": 1425,
+          "height": 588
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, \"Inter Fallback\"",
+          "lineHeight": "24px",
+          "color": "rgb(0, 0, 0)",
+          "width": "1425px",
+          "height": "588.203px",
+          "display": "block",
+          "flexDirection": "row",
+          "border": "0px solid rgb(0, 0, 0)",
+          "overflow": "hidden",
+          "position": "relative",
+          "opacity": "1",
+          "transition": "all",
+          "objectFit": "fill"
+        },
+        "images": [
+          {
+            "src": "https://www.matcharen.com/images/common/ren-logo-2.svg",
+            "originalSrc": "/images/common/ren-logo-2.svg",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-60 md:w-135.5"
+          },
+          {
+            "src": "https://www.matcharen.com/images/common/ren-logo-3.svg",
+            "originalSrc": "/images/common/ren-logo-3.svg",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-50 md:w-107"
+          }
+        ]
+      }
+    ],
+    "assets": {
+      "images": [
+        {
+          "src": "https://www.matcharen.com/images/common/ren-loading-logo.svg",
+          "originalSrc": "/images/common/ren-loading-logo.svg",
+          "srcset": null,
+          "alt": "Matcha ren logo",
+          "width": 179,
+          "height": 239,
+          "classes": "w-full h-full object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/images/common/ren-logo-2-white.svg",
+          "originalSrc": "/images/common/ren-logo-2-white.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": ""
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/mainView-sp-logo-matcha.svg",
+          "originalSrc": "/images/home/mainView-sp-logo-matcha.svg",
+          "srcset": null,
+          "alt": "Matcha REN sub-logo",
+          "width": 0,
+          "height": 0,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/matcha-ren-char.svg",
+          "originalSrc": "/images/home/matcha-ren-char.svg",
+          "srcset": null,
+          "alt": "Matcha REN sub-logo",
+          "width": 400,
+          "height": 190,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-1.webp&w=828&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-1.webp&w=1920&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-1.webp&w=828&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-1.webp&w=1920&q=75 2x",
+          "alt": "Matcha Mont Blanc dessert with bright green noodle-like topping on white cream layers in a clear cup. Japanese-inspired sweet treat with contrasting textures.",
+          "width": 1060,
+          "height": 1660,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-2.webp&w=828&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-2.webp&w=1920&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-2.webp&w=828&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-2.webp&w=1920&q=75 2x",
+          "alt": "Layered matcha-strawberry parfait in a clear cup. Red strawberries and cake at bottom, white cream in middle, and green matcha noodles on top with waffle cone decoration. A colorful Japanese-fusion dessert.",
+          "width": 1060,
+          "height": 1660,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-3.webp&w=828&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-3.webp&w=1920&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-3.webp&w=828&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-3.webp&w=1920&q=75 2x",
+          "alt": "Bright green matcha soft serve with spiral peaks in a clear cup, accompanied by white rice dumplings (dango) on a bamboo skewer. Modern presentation of traditional Japanese flavors.",
+          "width": 1040,
+          "height": 1660,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-4.webp&w=828&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-4.webp&w=1920&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-4.webp&w=828&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-4.webp&w=1920&q=75 2x",
+          "alt": "Yellow-green layered parfait featuring cereal base with mango sauce, white cream middle, and green matcha noodles on top. Decorated with yellow mango cubes and waffle cone, combining Asian and Western dessert elements.",
+          "width": 1060,
+          "height": 1660,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-5.webp&w=828&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-5.webp&w=1920&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-5.webp&w=828&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-5.webp&w=1920&q=75 2x",
+          "alt": "Two-in-one matcha dessert drink: iced matcha milk topped with matcha soft serve and a waffle cone in a clear cup. Combines beverage and ice cream in a single Japanese-inspired treat.",
+          "width": 1076,
+          "height": 1676,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/match&mochi-icon.svg",
+          "originalSrc": "/images/home/match&mochi-icon.svg",
+          "srcset": null,
+          "alt": "match&mochi-icon",
+          "width": 98,
+          "height": 98,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/ren-char.svg",
+          "originalSrc": "/images/home/ren-char.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": ""
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-topWave.webp&w=1080&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-topWave.webp&w=1080&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-topWave.webp&w=640&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2FmainView-sp-topWave.webp&w=1080&q=75 2x",
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-bottomWave.webp&w=1080&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-bottomWave.webp&w=1080&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-bottomWave.webp&w=640&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2FmainView-sp-bottomWave.webp&w=1080&q=75 2x",
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/mainView-rightWave.svg",
+          "originalSrc": "/images/home/mainView-rightWave.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 805,
+          "height": 375,
+          "classes": "absolute z-2 w-143 right-0 bottom-0 move-wave"
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/mainView-leftWave.svg",
+          "originalSrc": "/images/home/mainView-leftWave.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 575,
+          "height": 306,
+          "classes": "absolute z-2 w-153 left-0 bottom-0 move-wave"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fsecond-view-matcha.webp&w=1200&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fsecond-view-matcha.webp&w=3840&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fsecond-view-matcha.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fsecond-view-matcha.webp&w=3840&q=75 2x",
+          "alt": "The matcha sauce is being pressed out of a metal extruder and heaped into a clear cup.",
+          "width": 1104,
+          "height": 1904,
+          "classes": "mx-auto w-60 md:w-138"
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/bg-reception-black.svg",
+          "originalSrc": "/images/home/bg-reception-black.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 612,
+          "height": 306,
+          "classes": "w-full"
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/bg-reception-black.svg",
+          "originalSrc": "/images/home/bg-reception-black.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 612,
+          "height": 306,
+          "classes": "w-full"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-1.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-1.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-1.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-1.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-2.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-2.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-2.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-2.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-3.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-3.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-3.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-3.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-4.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-4.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-4.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-4.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-5.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-5.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-5.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-5.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-6.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-6.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-6.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-6.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-1.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-1.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-1.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-1.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-2.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-2.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-2.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-2.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-3.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-3.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-3.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-3.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-4.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-4.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-4.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-4.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-5.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-5.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-5.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-5.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-6.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-6.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-6.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-6.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fconcept-image.webp&w=384&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fconcept-image.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fconcept-image.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fconcept-image.webp&w=750&q=75 2x",
+          "alt": "Matcha sauce flows down from a special extruder into a transparent cup. The cup is held in the hand and receives the matcha topping in the form of sauce on top of the matcha cream. Matcha dessert serving process.",
+          "width": 960,
+          "height": 1480,
+          "classes": "h-auto w-full object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fcommon%2Fperson-01.webp&w=384&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fcommon%2Fperson-01.webp&w=384&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fcommon%2Fperson-01.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fcommon%2Fperson-01.webp&w=384&q=75 2x",
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "mr-0 ml-auto md:ml-0 md:mr-auto md:w-45"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fconcept-wave.webp&w=1920&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fconcept-wave.webp&w=1920&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fconcept-wave.webp&w=750&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fconcept-wave.webp&w=1920&q=75 2x",
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchadrink.webp&w=750&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchadrink.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchadrink.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchadrink.webp&w=750&q=75 2x",
+          "alt": "matcha drink",
+          "width": 0,
+          "height": 0,
+          "classes": "w-41.25 md:w-45 object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchashake.webp&w=750&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchashake.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchashake.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchashake.webp&w=750&q=75 2x",
+          "alt": "matcha shake",
+          "width": 0,
+          "height": 0,
+          "classes": "w-41.25 md:w-45 object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochicrepes.webp&w=750&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochicrepes.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochicrepes.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochicrepes.webp&w=750&q=75 2x",
+          "alt": "mochi crepes",
+          "width": 0,
+          "height": 0,
+          "classes": "w-41.25 md:w-45 object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchamontbalnc.webp&w=750&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchamontbalnc.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchamontbalnc.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchamontbalnc.webp&w=750&q=75 2x",
+          "alt": "matcha mont blanc",
+          "width": 0,
+          "height": 0,
+          "classes": "w-41.25 md:w-45 object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochiicecream.webp&w=750&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochiicecream.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochiicecream.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochiicecream.webp&w=750&q=75 2x",
+          "alt": "mochi ice cream",
+          "width": 0,
+          "height": 0,
+          "classes": "w-41.25 md:w-45 object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-pints.webp&w=750&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-pints.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-pints.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-item-pints.webp&w=750&q=75 2x",
+          "alt": "pints",
+          "width": 0,
+          "height": 0,
+          "classes": "w-41.25 md:w-45 object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-softserve.webp&w=750&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-softserve.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-softserve.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-item-softserve.webp&w=750&q=75 2x",
+          "alt": "softserve",
+          "width": 0,
+          "height": 0,
+          "classes": "w-41.25 md:w-45 object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-other.webp&w=750&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-other.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-other.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-item-other.webp&w=750&q=75 2x",
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-41.25 md:w-45 object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-wave.webp&w=1920&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-wave.webp&w=1920&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-wave.webp&w=640&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-wave.webp&w=1920&q=75 2x",
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-sp-wave.webp&w=1920&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-sp-wave.webp&w=1920&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-sp-wave.webp&w=640&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-sp-wave.webp&w=1920&q=75 2x",
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/images/common/three-person-parts.svg",
+          "originalSrc": "/images/common/three-person-parts.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-20 md:w-40 person-1"
+        },
+        {
+          "src": "https://www.matcharen.com/images/common/three-person-parts.svg",
+          "originalSrc": "/images/common/three-person-parts.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-20 md:w-40"
+        },
+        {
+          "src": "https://www.matcharen.com/images/common/three-person-parts.svg",
+          "originalSrc": "/images/common/three-person-parts.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-20 md:w-40 person-2"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Flink-list-image-char.webp&w=3840&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Flink-list-image-char.webp&w=3840&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Flink-list-image-char.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Flink-list-image-char.webp&w=3840&q=75 2x",
+          "alt": "enjoy matcha & mochi",
+          "width": 0,
+          "height": 0,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/news-wave.svg",
+          "originalSrc": "/images/home/news-wave.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-140 md:w-202"
+        },
+        {
+          "src": "https://www.matcharen.com/images/common/ren-logo-2.svg",
+          "originalSrc": "/images/common/ren-logo-2.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-60 md:w-135.5"
+        },
+        {
+          "src": "https://www.matcharen.com/images/common/ren-logo-3.svg",
+          "originalSrc": "/images/common/ren-logo-3.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-50 md:w-107"
+        }
+      ],
+      "backgroundImages": [
+        {
+          "tag": "li",
+          "classes": "relative w-full h-110 bg-[url(/images/home/link-list-image.webp)] bg-cover bg-no-repeat bg-center rounded-xl md:rounded-4xl sticky top-10 z-10 md:h-198",
+          "backgroundImage": "url(\"https://www.matcharen.com/images/home/link-list-image.webp\")"
+        },
+        {
+          "tag": "li",
+          "classes": "w-full h-110 overflow-hidden bg-[url(/images/home/location-link-bg.webp)] bg-center bg-cover before:bg-black before:absolute before:inset-0 before:z-10 before:opacity-10 rounded-xl sticky top-10 z-20 md:grid md:place-content-center md:rounded-4xl md:h-198",
+          "backgroundImage": "url(\"https://www.matcharen.com/images/home/location-link-bg.webp\")"
+        }
+      ],
+      "videos": [],
+      "svgs": 0
+    },
+    "sampleStyles": {
+      "nav": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "oklab(0.965283 0.00554597 0.000340402 / 0.85)",
+        "padding": "10px 52px",
+        "width": "689.641px",
+        "height": "60px",
+        "display": "flex",
+        "flexDirection": "row",
+        "alignItems": "center",
+        "gap": "70px",
+        "borderRadius": "16px",
+        "border": "0px solid rgb(0, 0, 0)",
+        "overflow": "hidden",
+        "position": "relative",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill"
+      },
+      "heroTitle": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "margin": "12px 0px 0px",
+        "flexDirection": "row",
+        "border": "0px solid rgb(0, 0, 0)",
+        "overflow": "visible",
+        "position": "static",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill"
+      },
+      "heroCarousel": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "width": "1425px",
+        "height": "580px",
+        "display": "block",
+        "flexDirection": "row",
+        "border": "0px solid rgb(0, 0, 0)",
+        "overflow": "hidden",
+        "position": "relative",
+        "zIndex": "1",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill"
+      },
+      "matchaSection": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "width": "1425px",
+        "height": "1224.19px",
+        "display": "block",
+        "flexDirection": "row",
+        "border": "0px solid rgb(0, 0, 0)",
+        "overflow": "hidden",
+        "position": "static",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill"
+      },
+      "conceptHeading": {
+        "fontSize": "96px",
+        "fontWeight": "400",
+        "fontFamily": "copperplate, serif",
+        "lineHeight": "96px",
+        "letterSpacing": "-2.4px",
+        "color": "rgb(247, 242, 243)",
+        "margin": "20px 0px 0px",
+        "width": "526.656px",
+        "height": "192px",
+        "display": "block",
+        "flexDirection": "row",
+        "border": "0px solid rgb(247, 242, 243)",
+        "overflow": "visible",
+        "position": "absolute",
+        "top": "280px",
+        "right": "798.344px",
+        "bottom": "456.219px",
+        "left": "100px",
+        "zIndex": "10",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill"
+      },
+      "menuGrid": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "width": "780px",
+        "height": "456px",
+        "display": "grid",
+        "flexDirection": "row",
+        "gap": "20px",
+        "gridTemplateColumns": "180px 180px 180px 180px",
+        "border": "0px solid rgb(0, 0, 0)",
+        "overflow": "visible",
+        "position": "relative",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill"
+      },
+      "footer": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "width": "1425px",
+        "height": "588.203px",
+        "display": "block",
+        "flexDirection": "row",
+        "border": "0px solid rgb(0, 0, 0)",
+        "overflow": "hidden",
+        "position": "relative",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill"
+      }
+    }
+  },
+  "mobile": {
+    "title": "REN | Authentic Matcha & Mochi Experience in California",
+    "url": "https://www.matcharen.com/?ref=lapaninja",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scrollHeight": 7922,
+    "htmlClass": "[--fluid-var-base:390] text-[calc(100/var(--fluid-var-base)*16vw)] md:[--fluid-var-base:1440]",
+    "bodyClass": "__className_f367f3 relative",
+    "cssVars": {
+      "--tracking-tight": "-.025em",
+      "--tw-ring-offset-shadow": "0 0 #0000",
+      "--tw-inset-shadow-alpha": "100%",
+      "--tw-ring-shadow": "0 0 #0000",
+      "--color-ren-green": "#00672a",
+      "--text-2xl": "1.5rem",
+      "--blur-lg": "16px",
+      "--text-9xl": "8rem",
+      "--tw-drop-shadow-alpha": "100%",
+      "--tracking-tighter": "-.05em",
+      "--text-7xl": "4.5rem",
+      "--text-lg": "1.125rem",
+      "--text-8xl--line-height": "1",
+      "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+      "--radius-3xl": "1.5rem",
+      "--text-5xl--line-height": "1",
+      "--text-2xl--line-height": "calc(2 / 1.5)",
+      "--tw-inset-ring-shadow": "0 0 #0000",
+      "--text-base--line-height": "calc(1.5 / 1)",
+      "--spacing": ".25rem",
+      "--radius-4xl": "2rem",
+      "--background": "#0a0a0a",
+      "--tw-translate-z": "0",
+      "--tw-scale-y": "1",
+      "--font-mono": "ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace",
+      "--text-8xl": "6rem",
+      "--text-xl--line-height": "calc(1.75 / 1.25)",
+      "--color-ren-green-second": "#007e27",
+      "--font-weight-semibold": "600",
+      "--text-sm": ".875rem",
+      "--tw-translate-y": "0",
+      "--blur-md": "12px",
+      "--swiper-theme-color": "#007aff",
+      "--text-9xl--line-height": "1",
+      "--tw-inset-shadow": "0 0 #0000",
+      "--tw-ring-offset-color": "#fff",
+      "--text-lg--line-height": "calc(1.75 / 1.125)",
+      "--tw-content": "\"\"",
+      "--color-white": "#fff",
+      "--color-ren-white": "#f7f2f3",
+      "--tw-shadow-alpha": "100%",
+      "--leading-tight": "1.25",
+      "--radius-sm": ".25rem",
+      "--font-sans": "ui-sans-serif,system-ui,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+      "--text-4xl": "2.25rem",
+      "--tw-scale-z": "1",
+      "--tw-border-style": "solid",
+      "--font-weight-bold": "700",
+      "--tracking-normal": "0em",
+      "--tw-shadow": "0 0 #0000",
+      "--text-sm--line-height": "calc(1.25 / .875)",
+      "--tw-translate-x": "0",
+      "--tw-ring-offset-width": "0px",
+      "--copper": "\"copperplate\",serif",
+      "--text-3xl--line-height": "calc(2.25 / 1.875)",
+      "--text-5xl": "3rem",
+      "--text-6xl": "3.75rem",
+      "--text-3xl": "1.875rem",
+      "--text-xs": ".75rem",
+      "--text-xs--line-height": "calc(1 / .75)",
+      "--default-font-family": "ui-sans-serif,system-ui,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+      "--color-black": "#000",
+      "--tw-scale-x": "1",
+      "--fluid-var-base": "390",
+      "--default-transition-duration": ".15s",
+      "--radius-xl": ".75rem",
+      "--radius-2xl": "1rem",
+      "--tw-space-y-reverse": "0",
+      "--text-6xl--line-height": "1",
+      "--radius-md": ".375rem",
+      "--text-7xl--line-height": "1",
+      "--text-xl": "1.25rem",
+      "--text-4xl--line-height": "calc(2.5 / 2.25)",
+      "--radius-lg": ".5rem",
+      "--text-base": "1rem",
+      "--default-mono-font-family": "ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace",
+      "--ease-in-out": "cubic-bezier(.4,0,.2,1)"
+    },
+    "fonts": [
+      "Inter, \"Inter Fallback\"",
+      "copperplate, serif"
+    ],
+    "colors": [
+      "rgb(0, 0, 0)",
+      "rgb(0, 103, 42)",
+      "rgb(247, 242, 243)",
+      "rgb(255, 255, 255)",
+      "rgb(0, 126, 39)"
+    ],
+    "sections": [
+      {
+        "index": 0,
+        "tag": "header",
+        "classes": "flex justify-between z-9999",
+        "text": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 98
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, \"Inter Fallback\"",
+          "lineHeight": "24px",
+          "color": "rgb(0, 0, 0)",
+          "width": "390px",
+          "height": "97.5px",
+          "display": "flex",
+          "flexDirection": "row",
+          "justifyContent": "space-between",
+          "border": "0px solid rgb(0, 0, 0)",
+          "overflow": "visible",
+          "position": "static",
+          "zIndex": "9999",
+          "opacity": "1",
+          "transition": "all",
+          "objectFit": "fill"
+        },
+        "images": [
+          {
+            "src": "https://www.matcharen.com/images/common/ren-loading-logo.svg",
+            "originalSrc": "/images/common/ren-loading-logo.svg",
+            "alt": "Matcha ren logo",
+            "width": 179,
+            "height": 239,
+            "classes": "w-full h-full object-cover"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "tag": "section",
+        "classes": "relative overflow-hidden max-h-150 min-h-auto h-[calc(100vh-80px)] md:h-screen md:max-h-screen md:-mt-40 md:pt-40 md:pb-40",
+        "text": "This website uses cookies to enhance your browsing experience and improve our services. For more information, please see our [Cookie Policy]. × We are offering rich, intense matcha in a variety of creative arrangements, delivering it in many different products to everyone \"REN\" is a Matcha & Mochi concept brand based in California.",
+        "rect": {
+          "x": 0,
+          "y": 98,
+          "width": 390,
+          "height": 600
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, \"Inter Fallback\"",
+          "lineHeight": "24px",
+          "color": "rgb(0, 0, 0)",
+          "width": "390px",
+          "height": "600px",
+          "display": "block",
+          "flexDirection": "row",
+          "border": "0px solid rgb(0, 0, 0)",
+          "overflow": "hidden",
+          "position": "relative",
+          "opacity": "1",
+          "transition": "all",
+          "objectFit": "fill"
+        },
+        "images": [
+          {
+            "src": "https://www.matcharen.com/images/home/mainView-sp-logo-matcha.svg",
+            "originalSrc": "/images/home/mainView-sp-logo-matcha.svg",
+            "alt": "Matcha REN sub-logo",
+            "width": 354,
+            "height": 55,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/images/home/matcha-ren-char.svg",
+            "originalSrc": "/images/home/matcha-ren-char.svg",
+            "alt": "Matcha REN sub-logo",
+            "width": 400,
+            "height": 190,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-1.webp&w=828&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-1.webp&w=1920&q=75",
+            "alt": "Matcha Mont Blanc dessert with bright green noodle-like topping on white cream layers in a clear cup. Japanese-inspired sweet treat with contrasting textures.",
+            "width": 1060,
+            "height": 1660,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-2.webp&w=828&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-2.webp&w=1920&q=75",
+            "alt": "Layered matcha-strawberry parfait in a clear cup. Red strawberries and cake at bottom, white cream in middle, and green matcha noodles on top with waffle cone decoration. A colorful Japanese-fusion dessert.",
+            "width": 1060,
+            "height": 1660,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-3.webp&w=828&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-3.webp&w=1920&q=75",
+            "alt": "Bright green matcha soft serve with spiral peaks in a clear cup, accompanied by white rice dumplings (dango) on a bamboo skewer. Modern presentation of traditional Japanese flavors.",
+            "width": 1040,
+            "height": 1660,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-4.webp&w=828&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-4.webp&w=1920&q=75",
+            "alt": "Yellow-green layered parfait featuring cereal base with mango sauce, white cream middle, and green matcha noodles on top. Decorated with yellow mango cubes and waffle cone, combining Asian and Western dessert elements.",
+            "width": 1060,
+            "height": 1660,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-5.webp&w=828&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-5.webp&w=1920&q=75",
+            "alt": "Two-in-one matcha dessert drink: iced matcha milk topped with matcha soft serve and a waffle cone in a clear cup. Combines beverage and ice cream in a single Japanese-inspired treat.",
+            "width": 1076,
+            "height": 1676,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/images/home/match&mochi-icon.svg",
+            "originalSrc": "/images/home/match&mochi-icon.svg",
+            "alt": "match&mochi-icon",
+            "width": 98,
+            "height": 98,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/images/home/ren-char.svg",
+            "originalSrc": "/images/home/ren-char.svg",
+            "alt": "",
+            "width": 359,
+            "height": 87,
+            "classes": ""
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-topWave.webp&w=640&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-topWave.webp&w=1080&q=75",
+            "alt": "",
+            "width": 510,
+            "height": 254,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-bottomWave.webp&w=640&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-bottomWave.webp&w=1080&q=75",
+            "alt": "",
+            "width": 510,
+            "height": 238,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/images/home/mainView-rightWave.svg",
+            "originalSrc": "/images/home/mainView-rightWave.svg",
+            "alt": "",
+            "width": 805,
+            "height": 375,
+            "classes": "absolute z-2 w-143 right-0 bottom-0 move-wave"
+          },
+          {
+            "src": "https://www.matcharen.com/images/home/mainView-leftWave.svg",
+            "originalSrc": "/images/home/mainView-leftWave.svg",
+            "alt": "",
+            "width": 575,
+            "height": 306,
+            "classes": "absolute z-2 w-153 left-0 bottom-0 move-wave"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "tag": "section",
+        "classes": "relative bg-(--color-ren-green) overflow-hidden md:flex md:justify-between",
+        "text": "What is \"Matcha\"? Japanese culture spanning a thousand years Matcha is a special presence with a history of over a thousand years in Japan. It was popularized by Zen monks and has been cherished as the centerpiece of the tea ceremony. Its vibrant green color and rich flavor are symbols of Japanese culture, continuing to captivate many people to this day. Superfood Matcha is rich in catechins, which have powerful antioxidant properties. In addition to helping control fat and cholesterol levels, it is also abundant in theanine, which promotes relaxation. Matcha is a superfood that supports a healthy lifestyle.",
+        "rect": {
+          "x": 0,
+          "y": 698,
+          "width": 390,
+          "height": 1304
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, \"Inter Fallback\"",
+          "lineHeight": "24px",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(0, 103, 42)",
+          "width": "390px",
+          "height": "1303.91px",
+          "display": "block",
+          "flexDirection": "row",
+          "border": "0px solid rgb(0, 0, 0)",
+          "overflow": "hidden",
+          "position": "relative",
+          "opacity": "1",
+          "transition": "all",
+          "objectFit": "fill"
+        },
+        "images": [
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fsecond-view-matcha.webp&w=1200&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fsecond-view-matcha.webp&w=3840&q=75",
+            "alt": "The matcha sauce is being pressed out of a metal extruder and heaped into a clear cup.",
+            "width": 1104,
+            "height": 1904,
+            "classes": "mx-auto w-60 md:w-138"
+          },
+          {
+            "src": "https://www.matcharen.com/images/home/bg-reception-black.svg",
+            "originalSrc": "/images/home/bg-reception-black.svg",
+            "alt": "",
+            "width": 612,
+            "height": 306,
+            "classes": "w-full"
+          },
+          {
+            "src": "https://www.matcharen.com/images/home/bg-reception-black.svg",
+            "originalSrc": "/images/home/bg-reception-black.svg",
+            "alt": "",
+            "width": 612,
+            "height": 306,
+            "classes": "w-full"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "tag": "section",
+        "classes": "overflow-hidden",
+        "text": "Concept We are a specialty shop offering matcha & mochi sweets, dedicated to bringing the traditional taste of Japanese matcha to the world. We feature rich matcha in a variety of creative arrangements, offering a wide range of products for you to enjoy. VIEW MORE VIEW MORE",
+        "rect": {
+          "x": 0,
+          "y": 2001,
+          "width": 390,
+          "height": 1243
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, \"Inter Fallback\"",
+          "lineHeight": "24px",
+          "color": "rgb(0, 0, 0)",
+          "width": "390px",
+          "height": "1242.72px",
+          "display": "block",
+          "flexDirection": "row",
+          "border": "0px solid rgb(0, 0, 0)",
+          "overflow": "hidden",
+          "position": "static",
+          "opacity": "1",
+          "transition": "all",
+          "objectFit": "fill"
+        },
+        "images": [
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fconcept-image.webp&w=384&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fconcept-image.webp&w=750&q=75",
+            "alt": "Matcha sauce flows down from a special extruder into a transparent cup. The cup is held in the hand and receives the matcha topping in the form of sauce on top of the matcha cream. Matcha dessert serving process.",
+            "width": 960,
+            "height": 1480,
+            "classes": "h-auto w-full object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fcommon%2Fperson-01.webp&w=384&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fcommon%2Fperson-01.webp&w=384&q=75",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "mr-0 ml-auto md:ml-0 md:mr-auto md:w-45"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fconcept-wave.webp&w=1920&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fconcept-wave.webp&w=1920&q=75",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-full h-auto object-cover"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "tag": "section",
+        "classes": "relative md:-mt-20",
+        "text": "Menu Rich Flavor, delivered to you. We have prepared special sweets and drinks made with carefully selected matcha. From soft serve and shakes to pint-sized ice cream, our wide variety of menu items will brighten your moments. VIEW MORE VIEW MORE MATCHA DRINK MATCHA SHAKE MOCHI CREPES MATCHA MONT BLANC MOCHI ICE CREAM PINTS SOFTSERVE",
+        "rect": {
+          "x": 0,
+          "y": 3244,
+          "width": 390,
+          "height": 1549
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, \"Inter Fallback\"",
+          "lineHeight": "24px",
+          "color": "rgb(0, 0, 0)",
+          "width": "390px",
+          "height": "1549.17px",
+          "display": "block",
+          "flexDirection": "row",
+          "border": "0px solid rgb(0, 0, 0)",
+          "overflow": "visible",
+          "position": "relative",
+          "opacity": "1",
+          "transition": "all",
+          "objectFit": "fill"
+        },
+        "images": [
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchadrink.webp&w=750&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchadrink.webp&w=750&q=75",
+            "alt": "matcha drink",
+            "width": 0,
+            "height": 0,
+            "classes": "w-41.25 md:w-45 object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchashake.webp&w=750&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchashake.webp&w=750&q=75",
+            "alt": "matcha shake",
+            "width": 0,
+            "height": 0,
+            "classes": "w-41.25 md:w-45 object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochicrepes.webp&w=750&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochicrepes.webp&w=750&q=75",
+            "alt": "mochi crepes",
+            "width": 0,
+            "height": 0,
+            "classes": "w-41.25 md:w-45 object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchamontbalnc.webp&w=750&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchamontbalnc.webp&w=750&q=75",
+            "alt": "matcha mont blanc",
+            "width": 0,
+            "height": 0,
+            "classes": "w-41.25 md:w-45 object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochiicecream.webp&w=750&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochiicecream.webp&w=750&q=75",
+            "alt": "mochi ice cream",
+            "width": 0,
+            "height": 0,
+            "classes": "w-41.25 md:w-45 object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-pints.webp&w=750&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-pints.webp&w=750&q=75",
+            "alt": "pints",
+            "width": 0,
+            "height": 0,
+            "classes": "w-41.25 md:w-45 object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-softserve.webp&w=750&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-softserve.webp&w=750&q=75",
+            "alt": "softserve",
+            "width": 0,
+            "height": 0,
+            "classes": "w-41.25 md:w-45 object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-other.webp&w=750&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-other.webp&w=750&q=75",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-41.25 md:w-45 object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-wave.webp&w=1920&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-wave.webp&w=1920&q=75",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-sp-wave.webp&w=1920&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-sp-wave.webp&w=1920&q=75",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-full h-auto object-cover"
+          },
+          {
+            "src": "https://www.matcharen.com/images/common/three-person-parts.svg",
+            "originalSrc": "/images/common/three-person-parts.svg",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-20 md:w-40 person-1"
+          },
+          {
+            "src": "https://www.matcharen.com/images/common/three-person-parts.svg",
+            "originalSrc": "/images/common/three-person-parts.svg",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-20 md:w-40"
+          },
+          {
+            "src": "https://www.matcharen.com/images/common/three-person-parts.svg",
+            "originalSrc": "/images/common/three-person-parts.svg",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-20 md:w-40 person-2"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "tag": "section",
+        "classes": "",
+        "text": "Location Experience the taste of matcha in your city We are sharing the charm of matcha at stores around the world. Please visit a store near you and enjoy a special moment. VIEW MORE VIEW MORE",
+        "rect": {
+          "x": 0,
+          "y": 4886,
+          "width": 390,
+          "height": 900
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, \"Inter Fallback\"",
+          "lineHeight": "24px",
+          "color": "rgb(0, 0, 0)",
+          "width": "390px",
+          "height": "900px",
+          "display": "block",
+          "flexDirection": "row",
+          "border": "0px solid rgb(0, 0, 0)",
+          "overflow": "visible",
+          "position": "static",
+          "opacity": "1",
+          "transition": "all",
+          "objectFit": "fill"
+        },
+        "images": [
+          {
+            "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Flink-list-image-char.webp&w=3840&q=75",
+            "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Flink-list-image-char.webp&w=3840&q=75",
+            "alt": "enjoy matcha & mochi",
+            "width": 0,
+            "height": 0,
+            "classes": "w-full h-auto object-cover"
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "tag": "section",
+        "classes": "overflow-hidden relative md:pb-[22vw]",
+        "text": "News May 15, 2025 Grand Opening Coming Soon to Art District LA Exciting news for matcha enthusiasts: Matcha REN is set to celebrate the grand opening of its new location in the Arts District of Los Angeles at 950 E 3rd St. Following the success of its pop-up, which has been delighting patrons with offerings like matcha lattes, mochi crepes, and soft serves, the establishment is transitioning into a permanent fixture in the neighborhood. The updated menu features refreshing options such as Matcha Soda, Banana Cream Matcha Latte, and fruit-infused matcha lattes including mango, strawberry, and blueberry varieties. Open daily from 12 PM to 9 PM, including holidays, Matcha REN invites you to experience its expanded selection of matcha-infused delights in a cozy and inviting setting. May 15, 2025 New Location coming this summer at Shops at Santa Anita Exciting news for matcha enthusiasts in t",
+        "rect": {
+          "x": 0,
+          "y": 5786,
+          "width": 390,
+          "height": 1576
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, \"Inter Fallback\"",
+          "lineHeight": "24px",
+          "color": "rgb(0, 0, 0)",
+          "width": "390px",
+          "height": "1576.19px",
+          "display": "block",
+          "flexDirection": "row",
+          "border": "0px solid rgb(0, 0, 0)",
+          "overflow": "hidden",
+          "position": "relative",
+          "opacity": "1",
+          "transition": "all",
+          "objectFit": "fill"
+        },
+        "images": [
+          {
+            "src": "https://www.matcharen.com/images/home/news-wave.svg",
+            "originalSrc": "/images/home/news-wave.svg",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-140 md:w-202"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "tag": "footer",
+        "classes": "relative overflow-hidden",
+        "text": "home about menu location contact We are offering rich, intense matcha in a variety of creative arrangements, delivering it in many different products to everyone. Social: Instagram © MATCHA REN",
+        "rect": {
+          "x": 0,
+          "y": 7362,
+          "width": 390,
+          "height": 560
+        },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, \"Inter Fallback\"",
+          "lineHeight": "24px",
+          "color": "rgb(0, 0, 0)",
+          "width": "390px",
+          "height": "559.656px",
+          "display": "block",
+          "flexDirection": "row",
+          "border": "0px solid rgb(0, 0, 0)",
+          "overflow": "hidden",
+          "position": "relative",
+          "opacity": "1",
+          "transition": "all",
+          "objectFit": "fill"
+        },
+        "images": [
+          {
+            "src": "https://www.matcharen.com/images/common/ren-logo-2.svg",
+            "originalSrc": "/images/common/ren-logo-2.svg",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-60 md:w-135.5"
+          },
+          {
+            "src": "https://www.matcharen.com/images/common/ren-logo-3.svg",
+            "originalSrc": "/images/common/ren-logo-3.svg",
+            "alt": "",
+            "width": 0,
+            "height": 0,
+            "classes": "w-50 md:w-107"
+          }
+        ]
+      }
+    ],
+    "assets": {
+      "images": [
+        {
+          "src": "https://www.matcharen.com/images/common/ren-loading-logo.svg",
+          "originalSrc": "/images/common/ren-loading-logo.svg",
+          "srcset": null,
+          "alt": "Matcha ren logo",
+          "width": 179,
+          "height": 239,
+          "classes": "w-full h-full object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/images/common/ren-logo-2-white.svg",
+          "originalSrc": "/images/common/ren-logo-2-white.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 702,
+          "height": 87,
+          "classes": ""
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/mainView-sp-logo-matcha.svg",
+          "originalSrc": "/images/home/mainView-sp-logo-matcha.svg",
+          "srcset": null,
+          "alt": "Matcha REN sub-logo",
+          "width": 354,
+          "height": 55,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/matcha-ren-char.svg",
+          "originalSrc": "/images/home/matcha-ren-char.svg",
+          "srcset": null,
+          "alt": "Matcha REN sub-logo",
+          "width": 400,
+          "height": 190,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-1.webp&w=828&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-1.webp&w=1920&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-1.webp&w=828&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-1.webp&w=1920&q=75 2x",
+          "alt": "Matcha Mont Blanc dessert with bright green noodle-like topping on white cream layers in a clear cup. Japanese-inspired sweet treat with contrasting textures.",
+          "width": 1060,
+          "height": 1660,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-2.webp&w=828&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-2.webp&w=1920&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-2.webp&w=828&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-2.webp&w=1920&q=75 2x",
+          "alt": "Layered matcha-strawberry parfait in a clear cup. Red strawberries and cake at bottom, white cream in middle, and green matcha noodles on top with waffle cone decoration. A colorful Japanese-fusion dessert.",
+          "width": 1060,
+          "height": 1660,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-3.webp&w=828&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-3.webp&w=1920&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-3.webp&w=828&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-3.webp&w=1920&q=75 2x",
+          "alt": "Bright green matcha soft serve with spiral peaks in a clear cup, accompanied by white rice dumplings (dango) on a bamboo skewer. Modern presentation of traditional Japanese flavors.",
+          "width": 1040,
+          "height": 1660,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-4.webp&w=828&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-4.webp&w=1920&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-4.webp&w=828&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-4.webp&w=1920&q=75 2x",
+          "alt": "Yellow-green layered parfait featuring cereal base with mango sauce, white cream middle, and green matcha noodles on top. Decorated with yellow mango cubes and waffle cone, combining Asian and Western dessert elements.",
+          "width": 1060,
+          "height": 1660,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-5.webp&w=828&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-5.webp&w=1920&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-5.webp&w=828&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmain-view-image-5.webp&w=1920&q=75 2x",
+          "alt": "Two-in-one matcha dessert drink: iced matcha milk topped with matcha soft serve and a waffle cone in a clear cup. Combines beverage and ice cream in a single Japanese-inspired treat.",
+          "width": 1076,
+          "height": 1676,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/match&mochi-icon.svg",
+          "originalSrc": "/images/home/match&mochi-icon.svg",
+          "srcset": null,
+          "alt": "match&mochi-icon",
+          "width": 98,
+          "height": 98,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/ren-char.svg",
+          "originalSrc": "/images/home/ren-char.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 359,
+          "height": 87,
+          "classes": ""
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-topWave.webp&w=640&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-topWave.webp&w=1080&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-topWave.webp&w=640&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2FmainView-sp-topWave.webp&w=1080&q=75 2x",
+          "alt": "",
+          "width": 510,
+          "height": 254,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-bottomWave.webp&w=640&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-bottomWave.webp&w=1080&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2FmainView-sp-bottomWave.webp&w=640&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2FmainView-sp-bottomWave.webp&w=1080&q=75 2x",
+          "alt": "",
+          "width": 510,
+          "height": 238,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/mainView-rightWave.svg",
+          "originalSrc": "/images/home/mainView-rightWave.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 805,
+          "height": 375,
+          "classes": "absolute z-2 w-143 right-0 bottom-0 move-wave"
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/mainView-leftWave.svg",
+          "originalSrc": "/images/home/mainView-leftWave.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 575,
+          "height": 306,
+          "classes": "absolute z-2 w-153 left-0 bottom-0 move-wave"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fsecond-view-matcha.webp&w=1200&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fsecond-view-matcha.webp&w=3840&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fsecond-view-matcha.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fsecond-view-matcha.webp&w=3840&q=75 2x",
+          "alt": "The matcha sauce is being pressed out of a metal extruder and heaped into a clear cup.",
+          "width": 1104,
+          "height": 1904,
+          "classes": "mx-auto w-60 md:w-138"
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/bg-reception-black.svg",
+          "originalSrc": "/images/home/bg-reception-black.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 612,
+          "height": 306,
+          "classes": "w-full"
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/bg-reception-black.svg",
+          "originalSrc": "/images/home/bg-reception-black.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 612,
+          "height": 306,
+          "classes": "w-full"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-1.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-1.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-1.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-1.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-2.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-2.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-2.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-2.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-3.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-3.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-3.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-3.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-4.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-4.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-4.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-4.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-5.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-5.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-5.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-5.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-6.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-6.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-6.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-6.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-1.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-1.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-1.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-1.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-2.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-2.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-2.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-2.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-3.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-3.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-3.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-3.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-4.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-4.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-4.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-4.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-5.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-5.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-5.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-5.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-6.webp&w=256&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-6.webp&w=640&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-6.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmatcha-drink-6.webp&w=640&q=75 2x",
+          "alt": "Matcha Flavored Drink Collection: A wide variety of drinks combining matcha with milk, fruit, etc.",
+          "width": 860,
+          "height": 1334,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fconcept-image.webp&w=384&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fconcept-image.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fconcept-image.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fconcept-image.webp&w=750&q=75 2x",
+          "alt": "Matcha sauce flows down from a special extruder into a transparent cup. The cup is held in the hand and receives the matcha topping in the form of sauce on top of the matcha cream. Matcha dessert serving process.",
+          "width": 960,
+          "height": 1480,
+          "classes": "h-auto w-full object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fcommon%2Fperson-01.webp&w=384&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fcommon%2Fperson-01.webp&w=384&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fcommon%2Fperson-01.webp&w=256&q=75 1x, /_next/image?url=%2Fimages%2Fcommon%2Fperson-01.webp&w=384&q=75 2x",
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "mr-0 ml-auto md:ml-0 md:mr-auto md:w-45"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fconcept-wave.webp&w=1920&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fconcept-wave.webp&w=1920&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fconcept-wave.webp&w=750&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fconcept-wave.webp&w=1920&q=75 2x",
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchadrink.webp&w=750&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchadrink.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchadrink.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchadrink.webp&w=750&q=75 2x",
+          "alt": "matcha drink",
+          "width": 0,
+          "height": 0,
+          "classes": "w-41.25 md:w-45 object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchashake.webp&w=750&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchashake.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchashake.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchashake.webp&w=750&q=75 2x",
+          "alt": "matcha shake",
+          "width": 0,
+          "height": 0,
+          "classes": "w-41.25 md:w-45 object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochicrepes.webp&w=750&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochicrepes.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochicrepes.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochicrepes.webp&w=750&q=75 2x",
+          "alt": "mochi crepes",
+          "width": 0,
+          "height": 0,
+          "classes": "w-41.25 md:w-45 object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchamontbalnc.webp&w=750&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchamontbalnc.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchamontbalnc.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-item-matchamontbalnc.webp&w=750&q=75 2x",
+          "alt": "matcha mont blanc",
+          "width": 0,
+          "height": 0,
+          "classes": "w-41.25 md:w-45 object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochiicecream.webp&w=750&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochiicecream.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochiicecream.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-item-mochiicecream.webp&w=750&q=75 2x",
+          "alt": "mochi ice cream",
+          "width": 0,
+          "height": 0,
+          "classes": "w-41.25 md:w-45 object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-pints.webp&w=750&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-pints.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-pints.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-item-pints.webp&w=750&q=75 2x",
+          "alt": "pints",
+          "width": 0,
+          "height": 0,
+          "classes": "w-41.25 md:w-45 object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-softserve.webp&w=750&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-softserve.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-softserve.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-item-softserve.webp&w=750&q=75 2x",
+          "alt": "softserve",
+          "width": 0,
+          "height": 0,
+          "classes": "w-41.25 md:w-45 object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-other.webp&w=750&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-other.webp&w=750&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-item-other.webp&w=384&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-item-other.webp&w=750&q=75 2x",
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-41.25 md:w-45 object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-wave.webp&w=1920&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-wave.webp&w=1920&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-wave.webp&w=640&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-wave.webp&w=1920&q=75 2x",
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Fmenu-sp-wave.webp&w=1920&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-sp-wave.webp&w=1920&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Fmenu-sp-wave.webp&w=640&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Fmenu-sp-wave.webp&w=1920&q=75 2x",
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/images/common/three-person-parts.svg",
+          "originalSrc": "/images/common/three-person-parts.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-20 md:w-40 person-1"
+        },
+        {
+          "src": "https://www.matcharen.com/images/common/three-person-parts.svg",
+          "originalSrc": "/images/common/three-person-parts.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-20 md:w-40"
+        },
+        {
+          "src": "https://www.matcharen.com/images/common/three-person-parts.svg",
+          "originalSrc": "/images/common/three-person-parts.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-20 md:w-40 person-2"
+        },
+        {
+          "src": "https://www.matcharen.com/_next/image?url=%2Fimages%2Fhome%2Flink-list-image-char.webp&w=3840&q=75",
+          "originalSrc": "/_next/image?url=%2Fimages%2Fhome%2Flink-list-image-char.webp&w=3840&q=75",
+          "srcset": "/_next/image?url=%2Fimages%2Fhome%2Flink-list-image-char.webp&w=1200&q=75 1x, /_next/image?url=%2Fimages%2Fhome%2Flink-list-image-char.webp&w=3840&q=75 2x",
+          "alt": "enjoy matcha & mochi",
+          "width": 0,
+          "height": 0,
+          "classes": "w-full h-auto object-cover"
+        },
+        {
+          "src": "https://www.matcharen.com/images/home/news-wave.svg",
+          "originalSrc": "/images/home/news-wave.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-140 md:w-202"
+        },
+        {
+          "src": "https://www.matcharen.com/images/common/ren-logo-2.svg",
+          "originalSrc": "/images/common/ren-logo-2.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-60 md:w-135.5"
+        },
+        {
+          "src": "https://www.matcharen.com/images/common/ren-logo-3.svg",
+          "originalSrc": "/images/common/ren-logo-3.svg",
+          "srcset": null,
+          "alt": "",
+          "width": 0,
+          "height": 0,
+          "classes": "w-50 md:w-107"
+        }
+      ],
+      "backgroundImages": [
+        {
+          "tag": "li",
+          "classes": "relative w-full h-110 bg-[url(/images/home/link-list-image.webp)] bg-cover bg-no-repeat bg-center rounded-xl md:rounded-4xl sticky top-10 z-10 md:h-198",
+          "backgroundImage": "url(\"https://www.matcharen.com/images/home/link-list-image.webp\")"
+        },
+        {
+          "tag": "li",
+          "classes": "w-full h-110 overflow-hidden bg-[url(/images/home/location-link-bg.webp)] bg-center bg-cover before:bg-black before:absolute before:inset-0 before:z-10 before:opacity-10 rounded-xl sticky top-10 z-20 md:grid md:place-content-center md:rounded-4xl md:h-198",
+          "backgroundImage": "url(\"https://www.matcharen.com/images/home/location-link-bg.webp\")"
+        }
+      ],
+      "videos": [],
+      "svgs": 0
+    },
+    "sampleStyles": {
+      "nav": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "oklab(0.965283 0.00554597 0.000340402 / 0.85)",
+        "padding": "10px 52px",
+        "display": "flex",
+        "flexDirection": "row",
+        "alignItems": "center",
+        "gap": "70px",
+        "borderRadius": "16px",
+        "border": "0px solid rgb(0, 0, 0)",
+        "overflow": "hidden",
+        "position": "relative",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill"
+      },
+      "heroTitle": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "margin": "12px 0px 0px",
+        "width": "390px",
+        "height": "55px",
+        "display": "block",
+        "flexDirection": "row",
+        "border": "0px solid rgb(0, 0, 0)",
+        "overflow": "visible",
+        "position": "static",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill"
+      },
+      "heroCarousel": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "width": "390px",
+        "height": "440px",
+        "display": "block",
+        "flexDirection": "row",
+        "border": "0px solid rgb(0, 0, 0)",
+        "overflow": "hidden",
+        "position": "relative",
+        "zIndex": "1",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill"
+      },
+      "matchaSection": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "width": "390px",
+        "height": "1242.72px",
+        "display": "block",
+        "flexDirection": "row",
+        "border": "0px solid rgb(0, 0, 0)",
+        "overflow": "hidden",
+        "position": "static",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill"
+      },
+      "conceptHeading": {
+        "fontSize": "60px",
+        "fontWeight": "400",
+        "fontFamily": "copperplate, serif",
+        "lineHeight": "60px",
+        "letterSpacing": "-1.5px",
+        "color": "rgb(247, 242, 243)",
+        "margin": "20px 0px 40px",
+        "width": "390px",
+        "height": "120px",
+        "display": "block",
+        "flexDirection": "row",
+        "border": "0px solid rgb(247, 242, 243)",
+        "overflow": "visible",
+        "position": "static",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill"
+      },
+      "menuGrid": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "width": "350px",
+        "height": "852px",
+        "display": "grid",
+        "flexDirection": "row",
+        "gap": "20px",
+        "gridTemplateColumns": "165px 165px",
+        "border": "0px solid rgb(0, 0, 0)",
+        "overflow": "visible",
+        "position": "relative",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill"
+      },
+      "footer": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "Inter, \"Inter Fallback\"",
+        "lineHeight": "24px",
+        "color": "rgb(0, 0, 0)",
+        "width": "390px",
+        "height": "559.656px",
+        "display": "block",
+        "flexDirection": "row",
+        "border": "0px solid rgb(0, 0, 0)",
+        "overflow": "hidden",
+        "position": "relative",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill"
+      }
+    }
+  }
+}
